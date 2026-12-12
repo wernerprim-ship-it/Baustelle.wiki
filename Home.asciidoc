@@ -2,7 +2,7 @@ Welcome to the Baustelle wiki!
 
 ## Architektur
  
-<code>
+<code><nowiki>
 +-----------------------------------------------------------------------+
 |  BROWSER / PWA (Offline-First Single-File App)                        |
 |                                                                       |
@@ -60,5 +60,5 @@ Welcome to the Baustelle wiki!
 |  +-----------------------------+     |  Last-Write-Wins)           |  |
 |                                      +-----------------------------+  |
 +-----------------------------------------------------------------------+
- </code>
+ </nowiki></code>
 
